@@ -22,9 +22,9 @@ We don't install any web frameworks automatically, so you'll have to do it on yo
 
 Once all your reqs are installed, start serving your app. There's a **VERY** important note here:
 
-> **ALWAYS** start your app with host `0.0.0.0` and port `5000`.
+> **ALWAYS** start your app with host `0.0.0.0` and port `8080`.
 
-Those are the ports exposed by RMOTR Notebooks. If you're on Django, you'll need to do `django-admin runserver 0.0.0.0:5000`, if you're on Flask, you'll need `app.run(host='0.0.0.0', port=5000)`.
+Those are the ports exposed by RMOTR Notebooks. If you're on Django, you'll need to do `django-admin runserver 0.0.0.0:8080`, if you're on Flask, you'll need `app.run(host='0.0.0.0', port=8080)`.
 
 Once your app is running, click on the blue rounded button at the bottom-right corner, and you'll see a submenu that reads "Open WebView":
 
